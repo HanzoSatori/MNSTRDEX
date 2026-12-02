@@ -1,0 +1,48 @@
+<!doctype html>
+<!-- LA STRUCTURE DE LA PAGE : une seule page, une canette à la fois -->
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MNSTRDEX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="logo">MNSTR<span>DEX</span></div>
+  <div id="compteur" class="compteur"></div>
+
+  <main class="scene">
+    <!-- Gauche : le nom et les détails -->
+    <section class="details">
+      <div id="numero" class="numero"></div>
+      <h1 id="nom"></h1>
+      <div id="infos" class="infos"></div>
+      <p id="gout" class="gout"></p>
+    </section>
+
+    <!-- Centre : la canette -->
+    <div class="canette-zone">
+      <div id="halo" class="halo"></div>
+      <img id="image" class="canette-img" alt="">
+      <div id="canette-vide" class="canette-vide"></div>
+    </div>
+
+    <!-- Droite : ma note -->
+    <section class="note-zone">
+      <div class="note-titre">Ma note</div>
+      <div id="note" class="note"></div>
+      <div class="barre"><div id="barre-remplie"></div></div>
+    </section>
+  </main>
+
+  <!-- Flèches pour passer d'une canette à l'autre -->
+  <button id="precedent" class="fleche gauche" aria-label="Canette précédente">‹</button>
+  <button id="suivant" class="fleche droite" aria-label="Canette suivante">›</button>
+
+  <!-- L'ordre compte : d'abord les données, ensuite le script -->
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
